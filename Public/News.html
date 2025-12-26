@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>News & Media | SWE-PHI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>SWE-PHI</h2>
+            <small>Public Health Newsroom</small>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="news.html" style="color:#ffcc00">News</a>
+            <a href="/admin-upload.html">Admin</a>
+        </nav>
+    </header>
+
+    <main style="padding: 40px 5%;">
+        <h1 style="text-align: center; color: #003366;">Institute Updates & Media Gallery</h1>
+        <div class="filter-section">
+    <input type="text" id="newsSearch" placeholder="Search news or documents..." onkeyup="filterNews()">
+    
+    <select id="typeFilter" onchange="filterNews()">
+        <option value="all">All Media Types</option>
+        <option value="video">Videos</option>
+        <option value="doc">Documents (PDF)</option>
+        <option value="audio">Audio/Podcasts</option>
+        <option value="graphic">Infographics</option>
+    </select>
+</div>
+        <div class="news-grid">
+            
+            <div class="news-card">
+                <div class="media-container">
+                    <video controls poster="video-thumbnail.jpg">
+                        <source src="uploads/institute-intro.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="card-content">
+                    <span class="tag video-tag"><i class="fas fa-video"></i> Video</span>
+                    <h3>Regional Health Forum 2025</h3>
+                    <p>Watch the highlights from the annual health conference held in Bonga.</p>
+                    <small>Published: Dec 20, 2025</small>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="media-container document-placeholder">
+                    <i class="fas fa-file-pdf fa-4x" style="color: #e74c3c;"></i>
+                </div>
+                <div class="card-content">
+                    <span class="tag doc-tag"><i class="fas fa-file-alt"></i> Document</span>
+                    <h3>Annual Malaria Report (PDF)</h3>
+                    <p>Detailed statistical report on malaria prevention efforts in the South West region.</p>
+                    <a href="uploads/malaria-report-2025.pdf" class="download-btn" download>
+                        <i class="fas fa-download"></i> Download Report
+                    </a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="media-container audio-box">
+                    <i class="fas fa-microphone-alt fa-3x" style="color: #003366; margin-bottom: 10px;"></i>
+                    <audio controls style="width: 100%;">
+                        <source src="uploads/health-radio-clip.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="card-content">
+                    <span class="tag audio-tag"><i class="fas fa-volume-up"></i> Audio</span>
+                    <h3>Health Awareness Radio Spot</h3>
+                    <p>Official radio broadcast regarding the upcoming vaccination campaign.</p>
+                    <small>Duration: 3:45</small>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="media-container">
+                    <img src="uploads/health-infographic.jpg" alt="Health Statistics" style="width:100%; height:100%; object-fit: cover;">
+                </div>
+                <div class="card-content">
+                    <span class="tag graphic-tag"><i class="fas fa-chart-pie"></i> Infographic</span>
+                    <h3>Vaccination Coverage Data</h3>
+                    <p>Graphic representation of child immunization rates across all zones.</p>
+                    <small>Source: Data Management Center</small>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 South West Ethiopia Region Public Health Institute</p>
+    </footer>
+</body>
+</html>

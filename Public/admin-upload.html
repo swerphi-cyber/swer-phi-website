@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Portal | SWE-PHI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body style="background-color: #f0f2f5;">
+    <header>
+        <div class="logo">
+            <h2>SWE-PHI</h2>
+            <small>Executive Admin Panel</small>
+        </div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/news.html">View News</a>
+            <a href="/login.html" style="color: #ff4d4d;">Logout</a>
+        </nav>
+    </header>
+
+    <main style="max-width: 800px; margin: 40px auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+        <h1 style="color: #003366;"><i class="fas fa-cloud-upload-alt"></i> Publish New Content</h1>
+        <p>Use this form to upload news, research papers (PDF), or health media.</p>
+        <hr>
+
+        <form action="/admin/upload" method="POST" enctype="multipart/form-data" style="display: flex; flex-direction: column; gap: 20px;">
+            <div>
+                <label><b>Content Title</b></label>
+                <input type="text" name="title" placeholder="e.g., Monthly Health Bulletin" required style="width: 100%; padding: 10px; margin-top: 5px;">
+            </div>
+
+            <div>
+                <label><b>Category / Media Type</b></label>
+                <select name="category" required style="width: 100%; padding: 10px; margin-top: 5px;">
+                    <option value="news">General News</option>
+                    <option value="doc">Official Document (PDF)</option>
+                    <option value="video">Video Documentary</option>
+                    <option value="audio">Audio Broadcast</option>
+                    <option value="graphic">Health Infographic</option>
+                </select>
+            </div>
+
+            <div>
+                <label><b>Description / Summary</b></label>
+                <textarea name="description" rows="4" placeholder="Brief summary of the content..." style="width: 100%; padding: 10px; margin-top: 5px;"></textarea>
+            </div>
+
+            <div style="background: #eef2f7; padding: 20px; border: 2px dashed #003366; border-radius: 5px; text-align: center;">
+                <label><b>Select File to Upload</b></label><br><br>
+                <input type="file" name="mediaFile" required>
+                <p style="font-size: 0.8rem; color: #666;">Supported: MP4, MP3, PDF, JPG, PNG</p>
+            </div>
+
+            <button type="submit" class="btn-primary" style="background: #003366; color: white; padding: 15px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">
+                <i class="fas fa-check-circle"></i> PUBLISH TO WEBSITE
+            </button>
+        </form>
+    </main>
+</body>
+</html>

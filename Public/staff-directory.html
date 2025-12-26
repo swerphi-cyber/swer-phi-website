@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Staff Directory | SWE-PHI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>SWE-PHI</h2>
+            <small>Internal Directory</small>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main style="padding: 40px 5%;">
+        <h1>Institute Staff Directory</h1>
+        <p>A comprehensive list of registered public health professionals at SWE-PHI.</p>
+
+        <div class="table-container">
+            <table id="staffTable">
+                <thead>
+                    <tr>
+                        <th>Photo</th>
+                        <th>Full Name</th>
+                        <th>Email Address</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="staffBody">
+                    <tr>
+                        <td><img src="wosen.jpg" class="table-avatar"></td>
+                        <td><strong>Wosen Chemese</strong></td>
+                        <td>wosen.c@swephi.gov.et</td>
+                        <td><span class="status-active">Director General</span></td>
+                        <td><button class="view-btn">Profile</button></td>
+                    </tr>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

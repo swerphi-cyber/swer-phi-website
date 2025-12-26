@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SWE-PHI | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>SWE-PHI</h2>
+            <small>South West Ethiopia Public Health Institute</small>
+        </div>
+        <nav>
+            
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="directorate.html">Directorates</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Staff Login</a>
+            <a href="/admin-upload.html">Admin</a>
+            
+        </nav>
+    </header>
+    <section class="dg-message-section">
+    <div class="dg-container">
+        <div class="dg-photo">
+            <div class="photo-placeholder" style="border: 4px solid #003366; overflow: hidden;">
+                <img src="wosen.jpg" alt="Mr. Wosen Chemese, Director General" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+        <div class="dg-text">
+            <h2>Message from the Director General</h2>
+            <h3 style="color: #2d8a4e;">Mr. Wosen Chemese</h3>
+            <p>
+                "Welcome to the official portal of the South West Ethiopia Region Public Health Institute. 
+                Our mission is to safeguard the health of our citizens through rigorous scientific research, 
+                advanced laboratory services, and proactive disease surveillance. We are committed to 
+                transparency and excellence as we work toward a healthier future for our region."
+            </p>
+            <p><em>Director General, SWE-PHI</em></p>
+        </div>
+    </div>
+</section>
+<section class="dg-message-section">
+    
+    <section class="dashboard-section">
+    <h2 class="section-title">Regional Health at a Glance</h2>
+    <div class="dashboard-grid">
+        <div class="stat-card">
+            <i class="fas fa-syringe fa-2x"></i>
+            <h3 id="stat-vaccination">85%</h3>
+            <p>Regional Vaccination Rate</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fas fa-hospital fa-2x"></i>
+            <h3 id="stat-hospitals">124</h3>
+            <p>Health Facilities Monitored</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fas fa-microscope fa-2x"></i>
+            <h3 id="stat-research">12</h3>
+            <p>Active Research Projects</p>
+        </div>
+
+        <div class="stat-card alert-active">
+            <i class="fas fa-exclamation-triangle fa-2x"></i>
+            <h3 id="stat-alerts">0</h3>
+            <p>Active Health Alerts</p>
+        </div>
+    </div>
+</section>
+</section>
+    <section class="hero">
+        <h1>Promoting Health & Preventing Disease</h1>
+        <p>Serving the South West Ethiopia Peoples' Region with excellence.</p>
+    </section>
+
+    <main style="padding: 20px 5%;">
+        <h2>Welcome to SWE-PHI</h2>
+        <p>Our institute is dedicated to research, disease surveillance, and laboratory services to ensure the well-being of our community.</p>
+        
+        <div class="comment-section">
+            <h3>Public Comments</h3>
+            <textarea id="userComment" placeholder="Leave a suggestion..."></textarea>
+            <button onclick="submitComment()">Post Comment</button>
+            <div id="commentDisplay"></div>
+        </div>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2025 South West Ethiopia Region Public Health Institute. All Rights Reserved.</p>
+        <p>Location: Tercha/Bonga, Ethiopia</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
